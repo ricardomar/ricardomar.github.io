@@ -13,19 +13,11 @@ layout: null
 - I have developed computational pipelines integrating multivariate brain image processing, biostatistics, computational modelling, and machine learning to identify neural correlates of cognitive and behavioural phenotypes, and to propose candidate biomarkers of brain health, neuropsychiatric disease stratification, and treatment response.
 
 
-## Photography 
-- [OrcID](https://orcid.org/0000-0001-7184-185X)
-- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57194264015)
-- [Web of Science](https://www.webofscience.com/wos/author/record/C-4965-2009/)
-- [Ciência Vitae](https://www.cienciavitae.pt/en/7F17-8F87-7BB8)
-- [Google Scholar](https://scholar.google.pt/citations?user=kJOYYusAAAAJ&hl=en/)
-- [ResearchGate](https://www.researchgate.net/profile/Ricardo_Martins5/)
-
-
-## External Research Profiles
+## Photography
 - [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg):
 
-## Pages
+
+## Website Pages
 - [Home](https://ricardomar.github.io/): Overview, research topics, contact
 - [CV](https://ricardomar.github.io/cv/): Links to comprehensive academic and professional CV details, detailing research experience, education, and technical expertise.
 - [Research](https://ricardomar.github.io/research/): Overview of active and past research projects and scientific topics.
@@ -33,6 +25,14 @@ layout: null
 - [Demos](https://ricardomar.github.io/demos/): Open science repositories, public datasets, software tools, source code, and demos.
 - [Contacts](https://ricardomar.github.io/contacts/): Institutional email, address, contact information, and links to official academic digital identifiers and research profiles.
 
+
+## External Research Profiles
+- [OrcID](https://orcid.org/0000-0001-7184-185X)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57194264015)
+- [Web of Science](https://www.webofscience.com/wos/author/record/C-4965-2009/)
+- [Ciência Vitae](https://www.cienciavitae.pt/en/7F17-8F87-7BB8)
+- [Google Scholar](https://scholar.google.pt/citations?user=kJOYYusAAAAJ&hl=en/)
+- [ResearchGate](https://www.researchgate.net/profile/Ricardo_Martins5/)
 
 
 ## Research focus
