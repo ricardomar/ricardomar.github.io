@@ -32,3 +32,7 @@
 - Machine intelligence
 - Peer review
 - Populations: healthy, Parkinsonian syndromes, Alzheimer's disease, stroke, schizophrenia, bipolar disorder, autism
+
+## Photography 
+
+- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg): Headshot photography of Ricardo Martins.
