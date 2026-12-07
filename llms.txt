@@ -1,0 +1,34 @@
+# Ricardo Martins
+
+> Quantitative neuroimaging research technician at CIBIT, ICNAS, University of Coimbra, working at the intersection of engineering, neuroimaging, and cognitive neuroscience.
+
+## Pages
+
+- [Home](https://ricardomar.github.io/): Overview, research topics, contact
+- [CV](https://ricardomar.github.io/cv/): Links to comprehensive academic and professional CV details, detailing research experience, education, and technical expertise.
+- [Research](https://ricardomar.github.io/research/): Overview of active and past research projects and scientific topics.
+- [Publications](https://ricardomar.github.io/publications/): Full-text peer-reviewed scientific publications, journal articles, and conference papers authored or co-authored by Ricardo Martins.
+- [Demos](https://ricardomar.github.io/demos/): Open science repositories, public datasets, software tools, source code, and demos.
+- [Contacts](https://ricardomar.github.io/contacts/): Institutional email, address, contact information, and links to official academic digital identifiers and research profiles.
+
+## Research focus
+
+- sMRI: morphometry and volumetry
+- fMRI: task-based activations and functional connectivity
+- PET: kinetic modelling and quantification
+- Quantitative Neuroimaging
+- Biomedical Imaging
+- Translational Research
+- Multimodal Neuroimaging Techniques
+- Positron Emission Tomography (PET)
+- Magnetic Resonance Imaging (MRI)
+- Functional Magnetic Resonance Imaging (fMRI)
+- Structural MRI: morphometry and volumetry
+- Functional MRI: task-based brain activations and functional connectivity
+- PET: kinetic modelling and quantification
+- Biostatistics
+- Multivariate signal and brain image processing
+- Computational modeling
+- Machine intelligence
+- Peer review
+- Populations: healthy, Parkinsonian syndromes, Alzheimer's disease, stroke, schizophrenia, bipolar disorder, autism

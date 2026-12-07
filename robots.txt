@@ -1,2 +1,58 @@
+# robots.txt - https://ricardomar.github.io/robots.txt
+# Policy: allow AI search / answer engines + user-triggered fetchers,
+# block training crawlers. Flip Disallow to Allow if you want training allowed.
+
+User-agent: OAI-SearchBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: Claude-SearchBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: PerplexityBot
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: GPTBot
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: ClaudeBot
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: Google-Extended
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: Applebot-Extended
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: CCBot
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: Bytespider
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: Amazonbot
+Disallow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: *
+Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=no
+
 Sitemap: https://ricardomar.github.io/sitemap.xml
