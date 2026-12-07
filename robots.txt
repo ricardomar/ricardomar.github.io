@@ -1,47 +1,18 @@
 # robots.txt - https://ricardomar.github.io/robots.txt
-# Policy: allow AI search / answer engines + user-triggered fetchers,
-# block training crawlers. Flip Disallow to Allow if you want training allowed.
+# Policy: allow search / AI answer engines, user-triggered fetchers,
+# and AI model training crawlers.
 
+# --- AI Search & Grounding Crawlers ---
 User-agent: OAI-SearchBot
 Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
 
 User-agent: Claude-SearchBot
 Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
 
 User-agent: PerplexityBot
 Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
 
-User-agent: GPTBot
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
-User-agent: ClaudeBot
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
-User-agent: Google-Extended
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
-User-agent: Applebot-Extended
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
-User-agent: CCBot
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
-User-agent: Bytespider
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
-User-agent: Amazonbot
-Disallow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
-
+# --- User-Triggered AI Fetchers ---
 User-agent: ChatGPT-User
 Allow: /
 
@@ -51,8 +22,34 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
+# --- AI Model Training Crawlers ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# --- Default Rule & Content Signals ---
 User-agent: *
 Allow: /
-Content-Signal: ai-train=yes, search=yes, ai-input=no
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://ricardomar.github.io/sitemap.xml
