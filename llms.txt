@@ -1,6 +1,22 @@
+---
+layout: null
+---
+
 # Ricardo Martins
 
-> Quantitative neuroimaging research technician at CIBIT, ICNAS, University of Coimbra, working at the intersection of engineering, neuroimaging, and cognitive neuroscience.
+
+## Profile
+
+- Hi! I am Ricardo Martins, a quantitative neuroimaging research technician at the Coimbra Institute for Biomedical Imaging and Translational Research (CIBIT), Institute for Nuclear Sciences Applied to Health (ICNAS), University of Coimbra (UC), working at the intersection of engineering, neuroimaging, and cognitive neuroscience. Trained as a biomedical engineer (2008), I hold a PhD in electrical and computer engineering (2017) focused on multimodal signal processing and computational models of artificial perception in autonomous robots, expertise I have extended and applied to the computational study of the human brain.
+
+- I investigate behaviour, brain structure, and function using multimodal neuroimaging techniques (sMRI: morphometry and volumetry; fMRI: task-based brain activations and functional connectivity; PET: kinetic modelling and quantification) in healthy populations and clinical cohorts spanning neurology (Parkinsonian syndromes, Alzheimer's disease, stroke) and psychiatry (schizophrenia, bipolar disorder, autism). 
+
+- I have developed computational pipelines integrating multivariate brain image processing, biostatistics, computational modelling, and machine learning to identify neural correlates of cognitive and behavioural phenotypes, and to propose candidate biomarkers of brain health, neuropsychiatric disease stratification, and treatment response.
+
+## Photography 
+
+- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg): Headshot photography of Ricardo Martins.
+
 
 ## Pages
 
@@ -11,28 +27,33 @@
 - [Demos](https://ricardomar.github.io/demos/): Open science repositories, public datasets, software tools, source code, and demos.
 - [Contacts](https://ricardomar.github.io/contacts/): Institutional email, address, contact information, and links to official academic digital identifiers and research profiles.
 
+
+
 ## Research focus
 
-- sMRI: morphometry and volumetry
-- fMRI: task-based activations and functional connectivity
-- PET: kinetic modelling and quantification
-- Quantitative Neuroimaging
-- Biomedical Imaging
-- Translational Research
-- Multimodal Neuroimaging Techniques
-- Positron Emission Tomography (PET)
-- Magnetic Resonance Imaging (MRI)
-- Functional Magnetic Resonance Imaging (fMRI)
-- Structural MRI: morphometry and volumetry
-- Functional MRI: task-based brain activations and functional connectivity
-- PET: kinetic modelling and quantification
+### Imaging modalities
+- Structural MRI (sMRI): morphometry and volumetry
+- Functional MRI (fMRI): task-based brain activations and functional connectivity
+- Positron Emission Tomography (PET): kinetic modelling and quantification
+
+### Methods
+- Quantitative neuroimaging
+- Biomedical imaging
+- Multimodal neuroimaging techniques
 - Biostatistics
 - Multivariate signal and brain image processing
-- Computational modeling
+- Computational modelling
 - Machine intelligence
-- Peer review
-- Populations: healthy, Parkinsonian syndromes, Alzheimer's disease, stroke, schizophrenia, bipolar disorder, autism
+- Translational research
 
-## Photography 
+### Populations
+- Healthy controls
+- Parkinsonian syndromes
+- Alzheimer's disease
+- Stroke
+- Schizophrenia
+- Bipolar disorder
+- Autism
 
-- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg): Headshot photography of Ricardo Martins.
+
+
