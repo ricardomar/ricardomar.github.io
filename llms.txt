@@ -4,17 +4,15 @@ layout: null
 
 # Ricardo Martins
 
+> Quantitative neuroimaging researcher and biomedical engineer at the Coimbra Institute for Biomedical Imaging and Translational Research (CIBIT) and ICNAS, University of Coimbra (ORCID: 0000-0001-7184-185X). Specializes in multimodal brain imaging (sMRI, fMRI, PET), kinetic modeling, and machine learning biomarkers across healthy and neuropsychiatric cohorts.
 
 ## Profile
-- Hi! I am Ricardo Martins, a quantitative neuroimaging research technician at the Coimbra Institute for Biomedical Imaging and Translational Research (CIBIT), Institute for Nuclear Sciences Applied to Health (ICNAS), University of Coimbra (UC), working at the intersection of engineering, neuroimaging, and cognitive neuroscience. Trained as a biomedical engineer (2008), I hold a PhD in electrical and computer engineering (2017) focused on multimodal signal processing and computational models of artificial perception in autonomous robots, expertise I have extended and applied to the computational study of the human brain.
-
-- I investigate behaviour, brain structure, and function using multimodal neuroimaging techniques (sMRI: morphometry and volumetry; fMRI: task-based brain activations and functional connectivity; PET: kinetic modelling and quantification) in healthy populations and clinical cohorts spanning neurology (Parkinsonian syndromes, Alzheimer's disease, stroke) and psychiatry (schizophrenia, bipolar disorder, autism). 
-
-- I have developed computational pipelines integrating multivariate brain image processing, biostatistics, computational modelling, and machine learning to identify neural correlates of cognitive and behavioural phenotypes, and to propose candidate biomarkers of brain health, neuropsychiatric disease stratification, and treatment response.
-
+- Quantitative neuroimaging research technician at the Coimbra Institute for Biomedical Imaging and Translational Research (CIBIT), Institute for Nuclear Sciences Applied to Health (ICNAS), University of Coimbra (UC), working at the intersection of engineering, neuroimaging, and cognitive neuroscience. Trained as a biomedical engineer (2008), holding a PhD in electrical and computer engineering (2017) focused on multimodal signal processing and computational models of artificial perception in autonomous robots, extended to the computational study of the human brain.
+- Investigates behaviour, brain structure, and function using multimodal neuroimaging techniques (sMRI: morphometry and volumetry; fMRI: task-based brain activations and functional connectivity; PET: kinetic modelling and quantification) in healthy populations and clinical cohorts spanning neurology (Parkinsonian syndromes, Alzheimer's disease, stroke) and psychiatry (schizophrenia, bipolar disorder, autism).
+- Develops computational pipelines integrating multivariate brain image processing, biostatistics, computational modelling, and machine learning to identify neural correlates of cognitive and behavioural phenotypes and propose candidate biomarkers of brain health, neuropsychiatric disease stratification, and treatment response.
 
 ## Photography
-- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg):
+- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg): Official portrait photograph of Ricardo Martins.
 
 
 ## Website Pages
@@ -33,7 +31,8 @@ layout: null
 - [Ciência Vitae](https://www.cienciavitae.pt/en/7F17-8F87-7BB8)
 - [Google Scholar](https://scholar.google.pt/citations?user=kJOYYusAAAAJ&hl=en/)
 - [ResearchGate](https://www.researchgate.net/profile/Ricardo_Martins5/)
-
+- [GitHub](https://github.com/ricardomar)
+- [LinkedIn](https://www.linkedin.com/in/ricmartins/)
 
 ## Research focus
 ### Imaging modalities
