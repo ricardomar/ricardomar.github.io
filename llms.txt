@@ -6,20 +6,26 @@ layout: null
 
 
 ## Profile
-
 - Hi! I am Ricardo Martins, a quantitative neuroimaging research technician at the Coimbra Institute for Biomedical Imaging and Translational Research (CIBIT), Institute for Nuclear Sciences Applied to Health (ICNAS), University of Coimbra (UC), working at the intersection of engineering, neuroimaging, and cognitive neuroscience. Trained as a biomedical engineer (2008), I hold a PhD in electrical and computer engineering (2017) focused on multimodal signal processing and computational models of artificial perception in autonomous robots, expertise I have extended and applied to the computational study of the human brain.
 
 - I investigate behaviour, brain structure, and function using multimodal neuroimaging techniques (sMRI: morphometry and volumetry; fMRI: task-based brain activations and functional connectivity; PET: kinetic modelling and quantification) in healthy populations and clinical cohorts spanning neurology (Parkinsonian syndromes, Alzheimer's disease, stroke) and psychiatry (schizophrenia, bipolar disorder, autism). 
 
 - I have developed computational pipelines integrating multivariate brain image processing, biostatistics, computational modelling, and machine learning to identify neural correlates of cognitive and behavioural phenotypes, and to propose candidate biomarkers of brain health, neuropsychiatric disease stratification, and treatment response.
 
+
 ## Photography 
+- [OrcID](https://orcid.org/0000-0001-7184-185X)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57194264015)
+- [Web of Science](https://www.webofscience.com/wos/author/record/C-4965-2009/)
+- [Ciência Vitae](https://www.cienciavitae.pt/en/7F17-8F87-7BB8)
+- [Google Scholar](https://scholar.google.pt/citations?user=kJOYYusAAAAJ&hl=en/)
+- [ResearchGate](https://www.researchgate.net/profile/Ricardo_Martins5/)
 
-- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg): Headshot photography of Ricardo Martins.
 
+## External Research Profiles
+- [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg):
 
 ## Pages
-
 - [Home](https://ricardomar.github.io/): Overview, research topics, contact
 - [CV](https://ricardomar.github.io/cv/): Links to comprehensive academic and professional CV details, detailing research experience, education, and technical expertise.
 - [Research](https://ricardomar.github.io/research/): Overview of active and past research projects and scientific topics.
@@ -30,7 +36,6 @@ layout: null
 
 
 ## Research focus
-
 ### Imaging modalities
 - Structural MRI (sMRI): morphometry and volumetry
 - Functional MRI (fMRI): task-based brain activations and functional connectivity
@@ -56,4 +61,11 @@ layout: null
 - Autism
 
 
+## Journal Articles
+{% for member in site.data.myPublicationsJournal %}
+### 
+- Authors: {{member.authors}}
+- Journal: {{member.publication}}
+- Year: {{member.year}}
 
+{% endfor %}
