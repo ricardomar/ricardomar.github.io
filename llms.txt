@@ -57,7 +57,7 @@ layout: null
 
 ## Journal Articles - markdown information
 {% for member in site.data.myPublicationsJournal %}
-### [{{member.title}}](https://ricardomar.github.io/publications-pdf/{{member.title}}.md)
+### [{{member.title}}](https://ricardomar.github.io/publications-pdf/{{member.id}}.md)
 {% endfor %}
 
 
