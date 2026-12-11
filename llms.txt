@@ -9,6 +9,8 @@ layout: null
 ## Photography
 - [Headshot photo](https://ricardomar.github.io/assets/images/photo-ricardo-martins-02.jpg): Official portrait photograph of Ricardo Martins.
 
+## Work e-mail
+- ricardo.martins@uc.pt
 
 ## Website Pages
 - [Home](https://ricardomar.github.io/): Overview, research topics, contact
