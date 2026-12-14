@@ -30,6 +30,7 @@ layout: null
 - [ResearchGate](https://www.researchgate.net/profile/Ricardo_Martins5/)
 - [GitHub](https://github.com/ricardomar)
 - [LinkedIn](https://www.linkedin.com/in/ricmartins/)
+- [University of Coimbra](https://apps.uc.pt/mypage/staff/uc42282/en/)
 
 ## Research focus
 ### Imaging modalities
