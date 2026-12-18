@@ -1,3 +1,15 @@
+- title: "Reduced motion responses in visual area hMT+ but not in V1 in schizophrenia with preserved perceptual dynamics and adaptation"
+  id: J26
+  authors: "M. I. Cravo, R. Martins, N. Madeira, R. Bernardes, M. Castelo-Branco"
+  publication: "Journal of Psychiatric Research"
+  year: "2026"
+  doi: "10.1016/j.jpsychires.2026.12.044"
+  link: "https://doi.org/10.1016/j.jpsychires.2026.12.044"
+  bib: "/publications-pdf/J26.bib"
+  abstract: abstract: "Perceptual alterations provide a window into cortical mechanisms of schizophrenia and have implications for cognitive function and dysfunction in this disorder. One theory of schizophrenia hypothesizes that neural adaptation—the ability of neurons to reduce their firing rate after prolonged stimulation—is affected, leading to perceptual anomalies such as reduced susceptibility to visual illusions and altered motion aftereffects. Here, we evaluate visual motion adaptation in schizophrenia by testing two predictions using perceptual dynamics and cortical responses in patients during presentation of an ambiguous bistable moving stimulus and its disambiguated versions. First, perceptual reports during presentation of the ambiguous stimulus allow us to study the effect of adaptation on perception: stronger adaptation would lead to faster perceptual dynamics. Second, functional magnetic resonance imaging (fMRI) recordings of neural responses in primary visual cortex (V1) and the middle temporal (hMT⁺) extrastriate area of the visual cortex during and after viewing the unambiguous stimulus allow us to study motion processing and how it is affected by neural adaptation. In particular, the blood-oxygen-level-dependent (BOLD) signal in area hMT⁺ after exposure to the unambiguous stimulus is used as a physiological marker of motion aftereffect-related responses: stronger adaptation would lead to stronger activation. Our analysis of percept duration and BOLD signal during and after stimulation reveals unchanged perceptual dynamics, reduced activation to motion in area hMT⁺ (but not in V1), and unaffected motion adaptation responses in schizophrenia patients compared with healthy controls and patients with bipolar disorder, who serve as a positive control given the evidence for biological overlap with schizophrenia. These results reiterate the existence of intermediate global motion processing deficits in schizophrenia while challenging the hypothesis of stronger adaptation and altered perceptual dynamics in this psychiatric disorder."
+
+
+  
 - title: "A placebo-controlled randomized cross-over lovastatin trial in neurofibromatosis type 1 reveals Ras/MAPK modulation of dynamic emotional face processing"
   id: J25
   authors: "D. Costa, T. Sousa, A. Espírito, A. Dionísio, M. Simões, I. Bernardino, R. Martins, M. Castelo-Branco"
